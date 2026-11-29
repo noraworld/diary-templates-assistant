@@ -61,6 +61,10 @@ on:
           - '紅ほっぺ'
           - 'ヨーグルト'
           - 'ギリシャヨーグルト'
+      flavor:
+        required: false
+        description: '味'
+        type: string
       category:
         required: true
         description: '分類'
@@ -179,6 +183,6 @@ jobs:
       search_query: "food 食事記録"
       template_name: "food-eaten"
       template_repo: "noraworld/diary-templates"
-      version: "0.3.0"
+      version: "0.3.1"
     secrets:
       token: ${{ secrets.GH_TOKEN }}

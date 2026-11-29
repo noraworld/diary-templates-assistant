@@ -2,6 +2,7 @@
 | 項目 | 内容 |
 | --- | :---: |
 | 食べたもの | ${{ github.event.inputs.food }} |
+| 味 | ${{ github.event.inputs.flavor || '—' }} |
 | 分類 | ${{ github.event.inputs.category }} |
 | 分量 | ${{ github.event.inputs.quantity }} ${{ github.event.inputs.unit }} |
 | MIND スコア | ${{ github.event.inputs.score }} |
