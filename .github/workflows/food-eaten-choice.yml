@@ -111,6 +111,7 @@ on:
           - '個'
           - '本'
           - '杯'
+          - '枚'
           - '袋'
           - '箱'
           - 'パック'
@@ -149,6 +150,8 @@ on:
           - 'はちみつ'
           - '納豆のタレ'
           - 'カラシ'
+          - '牛乳'
+          - 'ジャム'
       seasonings2:
         required: false
         description: '調味料 2'
@@ -162,6 +165,8 @@ on:
           - 'はちみつ'
           - '納豆のタレ'
           - 'カラシ'
+          - '牛乳'
+          - 'ジャム'
       seasonings3:
         required: false
         description: '調味料 3'
@@ -175,6 +180,8 @@ on:
           - 'はちみつ'
           - '納豆のタレ'
           - 'カラシ'
+          - '牛乳'
+          - 'ジャム'
 
 jobs:
   food:
@@ -183,6 +190,6 @@ jobs:
       search_query: "food 食事記録"
       template_name: "food-eaten"
       template_repo: "noraworld/diary-templates"
-      version: "0.3.1"
+      version: "0.3.2"
     secrets:
       token: ${{ secrets.GH_TOKEN }}
