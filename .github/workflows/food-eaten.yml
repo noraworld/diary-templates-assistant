@@ -58,21 +58,18 @@ on:
       seasonings1:
         required: false
         description: '調味料 1'
-        type: choice
-        options:
-          - ''
-          - 'エクストラヴァージンオリーブオイル'
-          - 'ドレッシング'
-          - '塩'
-          - '醤油'
-          - 'はちみつ'
-          - '納豆のタレ'
-          - 'カラシ'
-          - '牛乳'
-          - 'ジャム'
+        type: string
       seasonings2:
         required: false
         description: '調味料 2'
+        type: string
+      seasonings3:
+        required: false
+        description: '調味料 3'
+        type: string
+      seasonings4:
+        required: false
+        description: '調味料 4'
         type: choice
         options:
           - ''
@@ -85,9 +82,24 @@ on:
           - 'カラシ'
           - '牛乳'
           - 'ジャム'
-      seasonings3:
+      seasonings5:
         required: false
-        description: '調味料 3'
+        description: '調味料 5'
+        type: choice
+        options:
+          - ''
+          - 'エクストラヴァージンオリーブオイル'
+          - 'ドレッシング'
+          - '塩'
+          - '醤油'
+          - 'はちみつ'
+          - '納豆のタレ'
+          - 'カラシ'
+          - '牛乳'
+          - 'ジャム'
+      seasonings6:
+        required: false
+        description: '調味料 6'
         type: choice
         options:
           - ''
@@ -108,6 +120,6 @@ jobs:
       search_query: "food 食事記録"
       template_name: "food-eaten"
       template_repo: "noraworld/diary-templates"
-      version: "0.3.2"
+      version: "0.3.3"
     secrets:
       token: ${{ secrets.GH_TOKEN }}

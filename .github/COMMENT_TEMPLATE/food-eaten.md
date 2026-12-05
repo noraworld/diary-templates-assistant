@@ -15,6 +15,15 @@ ${{ endif }}
 ${{ if(github.event.inputs.seasonings3) }}
 * ${{ github.event.inputs.seasonings3 }}
 ${{ endif }}
+${{ if(github.event.inputs.seasonings4) }}
+* ${{ github.event.inputs.seasonings4 }}
+${{ endif }}
+${{ if(github.event.inputs.seasonings5) }}
+* ${{ github.event.inputs.seasonings5 }}
+${{ endif }}
+${{ if(github.event.inputs.seasonings6) }}
+* ${{ github.event.inputs.seasonings6 }}
+${{ endif }}
 
 ### 感想・その他
 ${{ github.event.inputs.impression || '特になし。' }}
